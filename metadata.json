@@ -1,0 +1,6 @@
+{
+  "name": "SkillTrim",
+  "description": "Compare your student resume against an internship job description to curate your Skills section and uncover unlisted experience without rewriting bullets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
